@@ -6,6 +6,7 @@ GitHub Pages 사이트 하나는 1 GB를 넘을 수 없어서 2026.12.24에 음�
 
 | 폴더 | 넣을 음원 |
 |---|---|
+| `telc-a2/` | telc A2 Modelltest 모든 회차(1회부터) |
 | `telc-b1/` | telc B1 Modelltest 9회부터 |
 | `telc-b2/` | telc B2 Modelltest 8회부터 |
 | `telc-c1-hs/` | telc C1 Hochschule Modelltest 9회부터 |
